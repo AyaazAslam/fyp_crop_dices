@@ -1,0 +1,87 @@
+================================================================================
+  CropShield AI (FYP UI) — Dusre laptop par zip se chalana
+================================================================================
+
+PEHLE YEH FILE KHOLO (sab se aasaan samajh):
+  COLLEGE-FRIEND-GUIDE.md
+
+================================================================================
+
+ZIP mein yeh NAHI hona chahiye (size barh jati hai ~700MB+):
+  - node_modules/
+  - .next/
+
+ZIP mein yeh ZAROOR hon:
+  - package.json
+  - package-lock.json
+  - src/ folder (poora)
+  - public/
+  - tsconfig.json, next.config.ts, postcss.config.mjs, eslint.config.mjs
+  - presntation.md, DOST-SETUP.txt (yeh file)
+
+--------------------------------------------------------------------------------
+STEP 1 — Zip extract
+--------------------------------------------------------------------------------
+  Folder kahi bhi rakho, maslan:
+  C:\Users\Ali\Desktop\fyp
+  ya Mac par: /Users/ali/Desktop/fyp
+
+--------------------------------------------------------------------------------
+STEP 2 — Node.js install (sirf ek dafa laptop par)
+--------------------------------------------------------------------------------
+  Download: https://nodejs.org  (LTS version 20 ya 22)
+  Install karo, terminal/CMD khol kar check:
+    node -v
+    npm -v
+  Dono version number dikhne chahiye.
+
+--------------------------------------------------------------------------------
+STEP 3 — Project folder mein terminal
+--------------------------------------------------------------------------------
+  Windows CMD:
+    cd C:\Users\Ali\Desktop\fyp
+
+  Mac Terminal:
+    cd ~/Desktop/fyp
+
+--------------------------------------------------------------------------------
+STEP 4 — Packages install (har naye laptop par ek dafa)
+--------------------------------------------------------------------------------
+    npm install
+
+  Internet chahiye. 2–5 minute lag sakte hain.
+  Is se node_modules folder ban jayega (normal hai).
+
+--------------------------------------------------------------------------------
+STEP 5 — UI chalao
+--------------------------------------------------------------------------------
+    npm run dev
+
+  Jab likhe "Ready" ya "Local: http://localhost:3000":
+  Browser kholo →  http://localhost:3000
+
+  Band karne ke liye terminal mein: Ctrl + C
+
+--------------------------------------------------------------------------------
+Agar error aaye
+--------------------------------------------------------------------------------
+  "npm not found"     → Node.js dubara install karo, PC restart
+  "EACCES" / permission → Mac: sudo mat use karo; folder Desktop par rakho
+  Port 3000 busy      → npm run dev -- -p 3001
+                        phir browser: http://localhost:3001
+  Module not found    → node_modules delete karo, phir npm install
+
+--------------------------------------------------------------------------------
+Screenshots / guide
+--------------------------------------------------------------------------------
+  presntation.md — poori samajh + page tour
+  docs/screenshots/README.md — kaunsi tasveer leni hai
+
+--------------------------------------------------------------------------------
+Real AI model (baad mein)
+--------------------------------------------------------------------------------
+  Abhi UI MOCK detection use karti hai.
+  Python API connect karne par .env.local file banao:
+    NEXT_PUBLIC_DETECTION_API_URL=http://127.0.0.1:8000
+
+================================================================================
